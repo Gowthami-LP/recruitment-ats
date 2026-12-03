@@ -11,7 +11,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt .
-RUN python -m pip install --upgrade pip "setuptools>=78.1.1" \
+RUN python -m pip install --upgrade pip \
     && python -m pip install -r requirements.txt \
     && python -m pip uninstall --yes pip setuptools
 
